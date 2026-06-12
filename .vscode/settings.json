@@ -1,0 +1,11 @@
+{
+    "sqltools.useNodeRuntime": true,
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "hr_database",
+            "database": "${workspaceFolder:hr-analytics-dashboard}/data/db/hr_database.db"
+        }
+    ]
+}

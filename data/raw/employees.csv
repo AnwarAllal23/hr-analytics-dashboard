@@ -1,0 +1,101 @@
+employee_id,first_name,last_name,department,job_title,hire_date,salary,status
+1,Christine,Deschênes,Ressources humaines,Conseiller RH,2017-08-05,56049,Actif
+2,Louis,Fontaine,Technologies de l'information,Développeur,2018-02-27,84348,Actif
+3,Gilles,Fréchette,Ressources humaines,Coordinateur RH,2019-07-19,46140,Actif
+4,Patricia,Lepage,Technologies de l'information,Développeur,2018-08-24,41739,Actif
+5,Édith,Bernier,Technologies de l'information,Technicien support,2017-03-02,75713,Actif
+6,Jonathan,Gingras,Opérations,Coordonnateur,2022-01-08,58231,Actif
+7,Françoise,Picard,Ressources humaines,Conseiller RH,2025-10-21,62298,Actif
+8,Olivia,Mathieu,Finance,Analyste financier,2024-07-18,90036,Actif
+9,Anaïs,Lamoureux,Finance,Analyste financier,2021-05-04,46338,Actif
+10,Frédérique,Renaud,Finance,Comptable,2026-04-18,92895,Actif
+11,Timothée,Cloutier,Ressources humaines,Coordinateur RH,2018-11-07,64807,Actif
+12,Raphaël,Dubois,Ressources humaines,Coordinateur RH,2024-09-21,80535,Actif
+13,Simone,Tardif,Finance,Analyste financier,2018-05-18,43003,Actif
+14,Catherine,Rodrigue,Technologies de l'information,Analyste TI,2020-01-14,55256,Inactif
+15,Océane,Desjardins,Ressources humaines,Coordinateur RH,2017-02-16,81660,Actif
+16,Claude,Savoie,Finance,Analyste financier,2019-12-01,53730,Actif
+17,Cécile,Perron,Finance,Analyste financier,2016-07-23,51215,Actif
+18,Édouard,Laflamme,Technologies de l'information,Développeur,2023-07-05,57691,Actif
+19,Étienne,Rivard,Technologies de l'information,Technicien support,2020-10-12,90352,Actif
+20,Jacqueline,Audet,Ressources humaines,Conseiller RH,2020-07-30,92759,Actif
+21,Stéphanie,Tessier,Finance,Comptable,2018-12-18,53826,Actif
+22,Roger,Guillemette,Finance,Analyste financier,2021-06-19,65928,Actif
+23,Gilbert,Larouche,Opérations,Coordonnateur,2016-10-07,56162,Actif
+24,Valérie,Deschênes,Finance,Comptable,2023-02-08,66175,Inactif
+25,Margot,Laliberté,Finance,Analyste financier,2025-07-24,49065,Inactif
+26,Denise,Robitaille,Opérations,Coordonnateur,2018-08-14,47185,Actif
+27,Jeanne,Drouin,Technologies de l'information,Technicien support,2017-03-05,84596,Actif
+28,Guillaume,Trudel,Opérations,Coordonnateur,2017-06-29,79052,Actif
+29,Agnès,Gélinas,Opérations,Agent administratif,2017-05-23,40752,Inactif
+30,Agnès,Gervais,Ressources humaines,Coordinateur RH,2020-03-18,62293,Actif
+31,Jean,Vachon,Ressources humaines,Coordinateur RH,2019-10-08,69735,Actif
+32,Marcel,Giroux,Ressources humaines,Coordinateur RH,2022-08-11,89935,Inactif
+33,Étienne,Provencher,Technologies de l'information,Technicien support,2019-02-12,80979,Inactif
+34,Claude,Giroux,Finance,Analyste financier,2022-03-08,89971,Actif
+35,Sarah,Paquette,Technologies de l'information,Technicien support,2017-05-17,74757,Inactif
+36,Valérie,Dumont,Ressources humaines,Coordinateur RH,2025-11-06,47331,Actif
+37,Sophie,Létourneau,Finance,Comptable,2020-03-17,55785,Actif
+38,Margot,Provencher,Ressources humaines,Conseiller RH,2022-11-24,93478,Actif
+39,Claude,Houle,Ressources humaines,Conseiller RH,2018-05-29,71148,Actif
+40,Odette,Hébert,Technologies de l'information,Analyste TI,2020-03-12,79753,Actif
+41,Véronique,Chouinard,Opérations,Coordonnateur,2017-06-27,89497,Inactif
+42,Béatrice,Legault,Technologies de l'information,Technicien support,2019-01-27,84019,Actif
+43,Guillaume,Villeneuve,Finance,Comptable,2025-01-14,69588,Inactif
+44,Laurence,Champagne,Ressources humaines,Conseiller RH,2020-04-07,62156,Actif
+45,Véronique,Demers,Ressources humaines,Conseiller RH,2018-12-29,40471,Actif
+46,Agnès,Proulx,Ressources humaines,Conseiller RH,2023-03-05,42058,Actif
+47,Caroline,Gendron,Finance,Analyste financier,2025-06-21,58250,Actif
+48,Benjamin,Mathieu,Opérations,Coordonnateur,2020-10-30,87405,Actif
+49,Claudine,Perron,Opérations,Coordonnateur,2023-04-09,92920,Actif
+50,Vincent,Lévesque,Opérations,Coordonnateur,2022-07-19,83187,Actif
+51,Gilbert,Lessard,Opérations,Agent administratif,2021-08-14,70606,Actif
+52,Raphaël,Lafontaine,Ressources humaines,Conseiller RH,2016-09-15,87724,Actif
+53,Luc,Lamoureux,Finance,Analyste financier,2019-01-26,52465,Actif
+54,Béatrice,Richer,Opérations,Coordonnateur,2016-08-06,58254,Actif
+55,Édouard,Sirois,Opérations,Coordonnateur,2018-07-25,44940,Inactif
+56,Luc,Leclerc,Opérations,Coordonnateur,2017-12-09,75427,Actif
+57,Emmanuelle,Robert,Ressources humaines,Conseiller RH,2022-05-05,55491,Inactif
+58,Benoît,Thibodeau,Technologies de l'information,Analyste TI,2021-04-27,54008,Actif
+59,Benoît,Lefebvre,Opérations,Coordonnateur,2025-04-27,40141,Actif
+60,Frédéric,Labonté,Opérations,Agent administratif,2023-10-26,91454,Inactif
+61,Georges,Deschênes,Opérations,Agent administratif,2017-12-01,87874,Actif
+62,Lucie,Perreault,Opérations,Coordonnateur,2020-01-20,54267,Actif
+63,Nathalie,Landry,Ressources humaines,Conseiller RH,2016-07-27,43746,Actif
+64,Étienne,St-Pierre,Ressources humaines,Coordinateur RH,2020-04-18,74807,Actif
+65,Jacqueline,Pépin,Technologies de l'information,Développeur,2017-07-22,45250,Inactif
+66,William,Brisson,Technologies de l'information,Développeur,2016-06-14,84250,Actif
+67,Robert,Martel,Technologies de l'information,Analyste TI,2019-10-12,77334,Actif
+68,Mélanie,Rioux,Technologies de l'information,Technicien support,2025-06-04,80591,Actif
+69,Laurent,Simard,Ressources humaines,Coordinateur RH,2023-07-08,77042,Actif
+70,Maurice,Laroche,Finance,Comptable,2024-03-03,86936,Actif
+71,Robert,Lachance,Finance,Analyste financier,2017-02-11,48577,Actif
+72,Lucy,Langlois,Finance,Comptable,2020-05-12,89274,Actif
+73,Julie,Bernard,Ressources humaines,Conseiller RH,2017-10-26,76896,Actif
+74,Élodie,Coulombe,Ressources humaines,Conseiller RH,2020-10-18,73153,Actif
+75,Émilie,Thibault,Finance,Analyste financier,2021-08-17,44508,Inactif
+76,Édith,Picard,Technologies de l'information,Analyste TI,2021-06-25,68716,Actif
+77,Denis,Proulx,Finance,Analyste financier,2020-04-22,76346,Actif
+78,Karine,Richard,Finance,Analyste financier,2024-08-07,48800,Inactif
+79,Jonathan,Hamel,Finance,Analyste financier,2018-10-29,88655,Inactif
+80,Jules,Houde,Technologies de l'information,Analyste TI,2021-05-08,53803,Actif
+81,Antoine,Brassard,Finance,Analyste financier,2022-09-20,57300,Actif
+82,Nicolas,Pépin,Opérations,Agent administratif,2023-06-30,43329,Inactif
+83,Émilie,Ferland,Ressources humaines,Coordinateur RH,2021-11-28,42889,Actif
+84,Noémie,Dionne,Ressources humaines,Coordinateur RH,2017-05-30,81753,Actif
+85,Maurice,Lachapelle,Finance,Analyste financier,2021-02-13,76154,Actif
+86,Sophie,Lafontaine,Opérations,Coordonnateur,2021-07-21,85286,Actif
+87,Pénélope,Bergeron,Technologies de l'information,Technicien support,2019-08-06,64196,Actif
+88,Richard,Couture,Technologies de l'information,Analyste TI,2016-08-13,60202,Actif
+89,Constance,Desrosiers,Finance,Analyste financier,2022-05-06,53767,Inactif
+90,Jacques,Béland,Technologies de l'information,Technicien support,2021-11-12,91125,Actif
+91,Gilbert,Trépanier,Opérations,Coordonnateur,2022-05-26,55514,Inactif
+92,Margot,Fréchette,Technologies de l'information,Développeur,2023-04-10,41624,Inactif
+93,Pauline,Lapointe,Technologies de l'information,Technicien support,2024-05-09,91274,Inactif
+94,Camille,Lacasse,Opérations,Coordonnateur,2026-04-01,91601,Actif
+95,Joseph,Lavallée,Ressources humaines,Coordinateur RH,2020-12-10,70847,Inactif
+96,Sarah,Dubé,Technologies de l'information,Développeur,2021-01-10,70166,Actif
+97,Marcel,Lévesque,Finance,Comptable,2020-02-27,54915,Actif
+98,David,Bélisle,Technologies de l'information,Développeur,2019-09-23,66113,Actif
+99,Georges,Lussier,Finance,Comptable,2020-10-02,90680,Inactif
+100,Bernard,Beaudry,Finance,Comptable,2025-10-17,66193,Actif
