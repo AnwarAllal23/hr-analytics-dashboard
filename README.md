@@ -157,21 +157,5 @@ FROM employees
 WHERE salary < 40000 OR salary > 95000;
 ```
 
-## Visualisations
 
-| Graphique | Type | Résultat |
-|---|---|---|
-| Employés par département | Histogramme | Finance 28, RH 26, TI 25, Ops 21 |
-| Salaire moyen par département | Histogramme | TI le plus élevé à 70 314 $ |
-| Répartition Actifs vs Inactifs | Camembert | 77% actifs, 23% inactifs |
-| Embauches par année | Courbe | Tendance sur 10 ans |
-| Contrôle qualité — salaires anormaux | Table | Aucune anomalie détectée |
 
-## Compétences démontrées
-
-- Génération et manipulation de données avec Python
-- Modélisation et chargement dans une base de données relationnelle
-- Rédaction de requêtes SQL analytiques
-- Contrôle qualité des données
-- Création d'un dashboard de visualisation interactif
-- Documentation technique
